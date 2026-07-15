@@ -178,6 +178,7 @@ public static class FileIO
             Manufacturers.Fanuc => new SystemFanuc(attributes, mechanicalGroups),
             Manufacturers.Igus => new SystemIgus(attributes, mechanicalGroups),
             Manufacturers.Jaka => new SystemJaka(attributes, mechanicalGroups),
+            Manufacturers.Rokae => new SystemRokae(attributes, mechanicalGroups),
             Manufacturers.All => throw new ArgumentException("Manufacturer 'All' is not valid for a robot system."),
             _ => throw Unsupported(manufacturer)
         };
@@ -260,6 +261,7 @@ public static class FileIO
                 Manufacturers.Fanuc => new RobotFanuc(model, payload, mechanismBase, joints),
                 Manufacturers.Igus => new RobotIgus(model, payload, mechanismBase, joints),
                 Manufacturers.Jaka => new RobotJaka(model, payload, mechanismBase, joints),
+                Manufacturers.Rokae => new RobotRokae(model, payload, mechanismBase, joints),
                 Manufacturers.All => throw new ArgumentException("Manufacturer 'All' is not valid for a robot arm."),
                 _ => throw Unsupported(manufacturer),
             },
