@@ -4,8 +4,8 @@
     <Product>Robots</Product>
     <Version>2.4.5</Version>
     <Authors>Robots Authors</Authors>
-    <Description>Create and simulate ABB, KUKA, UR, Staubli, Franka Emika, Doosan, Fanuc, Igus, and Jaka robot programs in Rhino 8, Grasshopper, and .NET.</Description>
-    <PackageTags>Robots;Robotics;ABB;KUKA;UR;Staubli;FrankaEmika;Doosan;Fanuc;Igus;Jaka</PackageTags>
+    <Description>Create and simulate ABB, KUKA, UR, Staubli, Franka Emika, Doosan, Fanuc, Igus, Jaka, and Rokae robot programs in Rhino 8, Grasshopper, and .NET.</Description>
+    <PackageTags>Robots;Robotics;ABB;KUKA;UR;Staubli;FrankaEmika;Doosan;Fanuc;Igus;Jaka;Rokae</PackageTags>
     <PackageProjectUrl>https://github.com/visose/robots</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <Icon>robots-icon.png</Icon>
